@@ -7,4 +7,5 @@
 - Hedging
 - VaR and expected shortfall
 
-[Literature](literature/)
+- [Literature](literature/)
+- [Research ideas](ideas/ideas.md)
